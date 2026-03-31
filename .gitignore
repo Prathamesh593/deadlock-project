@@ -1,0 +1,13 @@
+/.gradle
+/build
+/.idea
+/.vscode
+*.iml
+*.class
+*.log
+.DS_Store
+gradle-8.7-bin.zip
+gradle-8.7/
+gradlew
+gradlew.bat
+.gradle/
