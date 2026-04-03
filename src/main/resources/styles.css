@@ -1,17 +1,112 @@
+/* ================= ROOT ================= */
 .root {
-    -fx-font-family: "Segoe UI", "Inter", "Arial";
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+    -fx-background-color: #0f172a;
+    -fx-font-size: 13px;
 }
 
-.button {
-    -fx-padding: 6 12;
-    -fx-font-size: 12;
+/* ================= TOP CONTAINER ================= */
+.vbox {
+    -fx-spacing: 18;
+    -fx-padding: 30;
+    -fx-alignment: CENTER;   /* Center everything */
 }
 
-.text-field {
-    -fx-padding: 6;
-    -fx-font-size: 12;
+/* ================= FORM PANEL ================= */
+.vbox > * {
+    -fx-max-width: 800px;   /* Keep content centered and not stretched */
+    -fx-pref-width: 800px;
 }
 
+/* ================= TITLE ================= */
+.title-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+/* ================= LABEL ================= */
 .label {
-    -fx-font-size: 12;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+}
+
+/* ================= SECTION ================= */
+.section-label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* ================= INPUT ================= */
+.text-field {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-text-fill: white;
+}
+
+.text-field:focused {
+    -fx-border-color: #3b82f6;
+}
+
+/* ================= HBOX ================= */
+.hbox {
+    -fx-spacing: 12;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* ================= BUTTON BASE ================= */
+.button {
+    -fx-padding: 8 16;
+    -fx-font-size: 12px;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+/* ================= BUTTON COLORS (LESS LOUD) ================= */
+.primary-button {
+    -fx-background-color: #3b82f6;
+}
+
+.primary-button:hover {
+    -fx-background-color: #2563eb;
+}
+
+.success-button {
+    -fx-background-color: #22c55e;
+}
+
+.danger-button {
+    -fx-background-color: #ef4444;
+}
+
+.warning-button {
+    -fx-background-color: #f59e0b;
+}
+
+/* ================= REQUEST BOX ================= */
+.request-section {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 18;
+    -fx-spacing: 12;
+}
+
+/* ================= STATUS ================= */
+#statusLabel {
+    -fx-text-fill: #38bdf8;
+    -fx-font-weight: bold;
+}
+
+/* ================= CANVAS ================= */
+Canvas {
+    -fx-background-color: #020617;
 }
